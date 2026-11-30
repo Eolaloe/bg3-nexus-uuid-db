@@ -6547,8 +6547,8 @@
 ]},
 "1952":{"nexusModName":"No pants mod","nexusUploadedBy":"wbw201201","nexusModId":1952,"paks":[
 {"nexusFileName":"no pants for female","nexusFileVersion":"v3","nexusFileUploadedAt":1696106807,"pakFileName":"NoPantsModFemale.pak","nexusFileId":19640,"metaUuid":null},
-{"nexusFileName":"No pants for male","nexusFileVersion":"v3","nexusFileUploadedAt":1696106857,"pakFileName":"NoPantsModMale.pak","nexusFileId":19642,"metaUuid":null},
-{"nexusFileName":"Add Private Parts to NPCs","nexusFileVersion":"V1","nexusFileUploadedAt":1702062283,"pakFileName":"AddPrivateParts.pak","nexusFileId":33397,"metaUuid":null}
+{"nexusFileName":"No pants for male","nexusFileVersion":"v3","nexusFileUploadedAt":1696106857,"pakFileName":"NoPantsModMale.pak","nexusFileId":19642,"metaUuid":"623a24b8-5727-43cf-9c24-a09483d20fa6"},
+{"nexusFileName":"Add Private Parts to NPCs","nexusFileVersion":"V1","nexusFileUploadedAt":1702062283,"pakFileName":"AddPrivateParts.pak","nexusFileId":33397,"metaUuid":"7ef1ff7c-4e3e-4cc1-adc6-ce23e9d7d078"}
 ]},
 "1954":{"nexusModName":"Add wesslen's Parrying Weapons to Vendors","nexusUploadedBy":"Matereniam","nexusModId":1954,"paks":[
 {"nexusFileName":"Add Parrying Weapons to Vendors","nexusFileVersion":"1.01","nexusFileUploadedAt":1694119077,"pakFileName":"AddParryingWeaponsToVendors.pak","nexusFileId":14004,"metaUuid":"d00a2375-8d75-4261-a0a5-1494c4d47df9"}
@@ -71027,7 +71027,7 @@
 {"nexusFileName":"NPC Redesign   Isobel and Dame Aylin (Main)","nexusFileVersion":"1","nexusFileUploadedAt":1792346458,"pakFileName":"Aza_NPCre_Isobel-Aylin_b67fccf4-4aaf-6c1e-2492-7c62753fd077.pak","nexusFileId":133300,"metaUuid":"b67fccf4-4aaf-6c1e-2492-7c62753fd077"},
 {"nexusFileName":"Dame Aylin Variant (Black Brows and Eyelashes)","nexusFileVersion":"1","nexusFileUploadedAt":1792346869,"pakFileName":"Aza_NPCre_Aylin_BB-BL_Addon_2c0f43ac-723f-ab7d-8b6b-280a8512deeb.pak","nexusFileId":133301,"metaUuid":null},
 {"nexusFileName":"Isobel Variant (OG Face - Tanned)","nexusFileVersion":"1","nexusFileUploadedAt":1792347327,"pakFileName":"Aza_NPCre_Isobel_OGFace_Tanned_Addon_05fe53be-2e7a-8b1e-7176-fad7e96e8d5d.pak","nexusFileId":133303,"metaUuid":null},
-{"nexusFileName":"Isobel Variant (OG Face - Dyed Moon)","nexusFileVersion":"1","nexusFileUploadedAt":1792347337,"pakFileName":"Aza_NPCre_Isobel_OGFace_DyedMoon_Addon_7b6e9514-4c94-867f-a011-9eb6d5f3aabb.pak","nexusFileId":133304,"metaUuid":null},
+{"nexusFileName":"Isobel Variant (OG Face - Dyed Moon)","nexusFileVersion":"1","nexusFileUploadedAt":1792347337,"pakFileName":"Aza_NPCre_Isobel_OGFace_DyedMoon_Addon_7b6e9514-4c94-867f-a011-9eb6d5f3aabb.pak","nexusFileId":133304,"metaUuid":"7b6e9514-4c94-867f-a011-9eb6d5f3aabb"},
 {"nexusFileName":"Isobel Variant (OG Face - Afterlife)","nexusFileVersion":"1","nexusFileUploadedAt":1792347340,"pakFileName":"Aza_NPCre_Isobel_OGFace_Afterlife_Addon_ec582d40-cdb4-42b5-eb9a-2861eaa6b040.pak","nexusFileId":133305,"metaUuid":null},
 {"nexusFileName":"Isobel Variant (Alt Face - Tanned)","nexusFileVersion":"1","nexusFileUploadedAt":1792347342,"pakFileName":"Aza_NPCre_Isobel_AltFace_Tanned_Addon_5d1f7db5-6d3c-b9d9-bb77-f5704eb9c1b3.pak","nexusFileId":133306,"metaUuid":null},
 {"nexusFileName":"Isobel Variant (Alt Face - Dyed Moon)","nexusFileVersion":"1","nexusFileUploadedAt":1792347345,"pakFileName":"Aza_NPCre_Isobel_AltFace_DyedMoon_Addon_8664725b-7c8d-591e-07d7-84b2183edf8f.pak","nexusFileId":133307,"metaUuid":null}
