@@ -3406,8 +3406,8 @@
 {"nexusFileName":"Dominate Blood Dice - Manual Install","nexusFileVersion":"1.1.0","nexusFileUploadedAt":1697148059,"pakFileName":"DiceSet04.pak","nexusFileId":22441,"metaUuid":null},
 {"nexusFileName":"Dominate Evergreen Dice - Manual Install","nexusFileVersion":"1.0.0","nexusFileUploadedAt":1697152238,"pakFileName":"DiceSet04.pak","nexusFileId":22447,"metaUuid":null},
 {"nexusFileName":"Dominate Twilight Dice - Manual Install","nexusFileVersion":"1.0.0","nexusFileUploadedAt":1697152411,"pakFileName":"DiceSet04.pak","nexusFileId":22448,"metaUuid":null},
-{"nexusFileName":"Dominate Evergreen Dice","nexusFileVersion":"1.1.0","nexusFileUploadedAt":1706328827,"pakFileName":"DominateEvergreen.pak","nexusFileId":41867,"metaUuid":null},
-{"nexusFileName":"Dominate Twilight Dice","nexusFileVersion":"1.1.0","nexusFileUploadedAt":1706328875,"pakFileName":"DominateTwilightDice.pak","nexusFileId":41868,"metaUuid":null}
+{"nexusFileName":"Dominate Evergreen Dice","nexusFileVersion":"1.1.0","nexusFileUploadedAt":1706328827,"pakFileName":"DominateEvergreen.pak","nexusFileId":41867,"metaUuid":"8ea3590f-0d18-4da4-9db0-e320758a82ce"},
+{"nexusFileName":"Dominate Twilight Dice","nexusFileVersion":"1.1.0","nexusFileUploadedAt":1706328875,"pakFileName":"DominateTwilightDice.pak","nexusFileId":41868,"metaUuid":"743acd39-7e0f-4f84-9fda-b52776037e3d"}
 ]},
 "1266":{"nexusModName":"Astral Sea Dice Set","nexusUploadedBy":"JohnZyxx","nexusModId":1266,"paks":[
 {"nexusFileName":"Astral Dice 1.4","nexusFileVersion":"1.4","nexusFileUploadedAt":1728808233,"pakFileName":"AstralDice_ad8785cd-a00e-3365-0029-4ff66600d48c.pak","nexusFileId":75145,"metaUuid":"ad8785cd-a00e-3365-0029-4ff66600d48c"}
@@ -24116,7 +24116,7 @@
 {"nexusFileName":"Stone Aegis - Lasts until Long Rest","nexusFileVersion":"1.0.0.0","nexusFileUploadedAt":1737486436,"pakFileName":"BG3_StoneSorcery_StoneAegis_Long.pak","nexusFileId":84508,"metaUuid":null},
 {"nexusFileName":"BG3 - Stone Sorcery","nexusFileVersion":"1.0.0.6","nexusFileUploadedAt":1745048594,"pakFileName":"BG3_StoneSorcery.pak","nexusFileId":89658,"metaUuid":"0b84a72c-4907-4ae7-bd83-baf90c9fa92b"},
 {"nexusFileName":"BG3 - Stone Sorcery - Level 12 Version","nexusFileVersion":"1.0.0.6","nexusFileUploadedAt":1745048628,"pakFileName":"BG3_StoneSorcery.pak","nexusFileId":89659,"metaUuid":null},
-{"nexusFileName":"BG3 - Stone Sorcery - Raw levels version","nexusFileVersion":"1.0.0.6","nexusFileUploadedAt":1745048659,"pakFileName":"BG3_StoneSorcery.pak","nexusFileId":89660,"metaUuid":null}
+{"nexusFileName":"BG3 - Stone Sorcery - Raw levels version","nexusFileVersion":"1.0.0.6","nexusFileUploadedAt":1745048659,"pakFileName":"BG3_StoneSorcery.pak","nexusFileId":89660,"metaUuid":"0b84a72c-4907-4ae7-bd83-baf90c9fa92b"}
 ]},
 "8301":{"nexusModName":"Precious Pet Collars","nexusUploadedBy":"KinntheGreen","nexusModId":8301,"paks":[
 {"nexusFileName":"PreciousPetCollar_Cloak","nexusFileVersion":"1","nexusFileUploadedAt":1713191272,"pakFileName":"PreciousPetCollar_Cloak.pak","nexusFileId":53847,"metaUuid":"2b95f342-3419-475e-94c5-6e8b01e095fe"},
@@ -65567,13 +65567,13 @@
 {"nexusFileName":"Twilight Dice","nexusFileVersion":"1","nexusFileUploadedAt":1783984122,"pakFileName":"Twilight Dice.pak","nexusFileId":125578,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"},
 {"nexusFileName":"Fire Ruby Dice","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321381,"pakFileName":"Fire Ruby Dice.pak","nexusFileId":125862,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"},
 {"nexusFileName":"Starry Dice","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321533,"pakFileName":"Starry Dice.pak","nexusFileId":125864,"metaUuid":null},
-{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Dusky Dice.pak","nexusFileId":125865,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"},
-{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Fire Ruby Dice.pak","nexusFileId":125865,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"},
-{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Starry Dice.pak","nexusFileId":125865,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"},
-{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Sunbeam Dice.pak","nexusFileId":125865,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"},
-{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Sunshine Orange Dice.pak","nexusFileId":125865,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"},
-{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Twilight Dice.pak","nexusFileId":125865,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"},
-{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Vaporwave Dice.pak","nexusFileId":125865,"metaUuid":"488d829f-2414-418c-8aff-6d3a27d89f53"}
+{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Dusky Dice.pak","nexusFileId":125865,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"},
+{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Fire Ruby Dice.pak","nexusFileId":125865,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"},
+{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Starry Dice.pak","nexusFileId":125865,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"},
+{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Sunbeam Dice.pak","nexusFileId":125865,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"},
+{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Sunshine Orange Dice.pak","nexusFileId":125865,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"},
+{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Twilight Dice.pak","nexusFileId":125865,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"},
+{"nexusFileName":"Sunset Dice (all in one)","nexusFileVersion":"1.1","nexusFileUploadedAt":1784321627,"pakFileName":"Vaporwave Dice.pak","nexusFileId":125865,"metaUuid":"b072517e-4f55-423f-80a2-feb1633cd8d7"}
 ]},
 "23822":{"nexusModName":"Shared Bags for Your Party","nexusUploadedBy":"Eolaloe","nexusModId":23822,"paks":[
 {"nexusFileName":"Better Inventory UI Patch","nexusFileVersion":"1.1.0.0","nexusFileUploadedAt":1788404448,"pakFileName":"SharedBags_BIUIPatch.pak","nexusFileId":129580,"metaUuid":"a9cde387-476e-43a7-a292-d9f96c817f99"},
@@ -65617,14 +65617,14 @@
 {"nexusFileName":"Antique Jade Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348270,"pakFileName":"Antique Jade Dice.pak","nexusFileId":125910,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
 {"nexusFileName":"Sandstone Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348289,"pakFileName":"Sandstone Dice.pak","nexusFileId":125911,"metaUuid":"ad4c9191-2ba3-4ac9-a455-e2c4dce6f827"},
 {"nexusFileName":"Magma Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348310,"pakFileName":"Magma Dice.pak","nexusFileId":125912,"metaUuid":"3ee66f92-3099-456b-893c-26ea4a4471a6"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Antique Jade Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Copper Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Faceted Emerald Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Lapis Lazuli Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Magma Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Porcelain Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Sandstone Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"},
-{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Silver Dice.pak","nexusFileId":125913,"metaUuid":"46e631ad-8950-491c-bb9f-ae675d17420c"}
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Antique Jade Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"},
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Copper Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"},
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Faceted Emerald Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"},
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Lapis Lazuli Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"},
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Magma Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"},
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Porcelain Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"},
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Sandstone Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"},
+{"nexusFileName":"AIO Treasure Dice","nexusFileVersion":"1","nexusFileUploadedAt":1784348352,"pakFileName":"Silver Dice.pak","nexusFileId":125913,"metaUuid":"848f46f8-0ec7-4006-9f8d-1008636f75da"}
 ]},
 "23839":{"nexusModName":"Ember's Armoury (Steel Rose Rapiers)","nexusUploadedBy":"Ariefel","nexusModId":23839,"paks":[
 {"nexusFileName":"steelroserapier","nexusFileVersion":"1.1.0.2","nexusFileUploadedAt":1784545216,"pakFileName":"SteelRoseRapier_6d4048e2-74e6-f8d8-a11e-b14e0984795f.pak","nexusFileId":126071,"metaUuid":"6d4048e2-74e6-f8d8-a11e-b14e0984795f"}
@@ -67092,8 +67092,8 @@
 {"nexusFileName":"Early Access Dream Visitor Restored for Korean","nexusFileVersion":"1.0.1.1","nexusFileUploadedAt":1786824207,"pakFileName":"HT_EA_Daisy_kr.pak","nexusFileId":128164,"metaUuid":"17c2d433-a2a3-44a7-a505-27292e318a2d"}
 ]},
 "24453":{"nexusModName":"Move With World Map","nexusUploadedBy":"Kenyann","nexusModId":24453,"paks":[
-{"nexusFileName":"MoveWithWorldMap ","nexusFileVersion":"1.1.1","nexusFileUploadedAt":1790016482,"pakFileName":"MoveWithWorldMap.pak","nexusFileId":131080,"metaUuid":"21b7486e-1b0c-4d07-9028-c3d47602c9fa"},
-{"nexusFileName":"MoveWithWorldMap ","nexusFileVersion":"1.1.1","nexusFileUploadedAt":1790016482,"pakFileName":"MoveWithWorldMapUI.pak","nexusFileId":131080,"metaUuid":"21b7486e-1b0c-4d07-9028-c3d47602c9fa"}
+{"nexusFileName":"MoveWithWorldMap ","nexusFileVersion":"1.1.1","nexusFileUploadedAt":1790016482,"pakFileName":"MoveWithWorldMap.pak","nexusFileId":131080,"metaUuid":"89454f8d-0473-4263-80d3-c8ea9ed516d3"},
+{"nexusFileName":"MoveWithWorldMap ","nexusFileVersion":"1.1.1","nexusFileUploadedAt":1790016482,"pakFileName":"MoveWithWorldMapUI.pak","nexusFileId":131080,"metaUuid":"89454f8d-0473-4263-80d3-c8ea9ed516d3"}
 ]},
 "24454":{"nexusModName":"Lae'zel's Cage Trap Fixed","nexusUploadedBy":"NecroticFlame","nexusModId":24454,"paks":[
 {"nexusFileName":"Cage Trap Fixed","nexusFileVersion":"1.0.3","nexusFileUploadedAt":1787800147,"pakFileName":"CageTrapFixed_e0314fc8-37e6-142c-53f9-770467e6d02a.pak","nexusFileId":129133,"metaUuid":"e0314fc8-37e6-142c-53f9-770467e6d02a"}
